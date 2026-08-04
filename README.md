@@ -39,8 +39,8 @@ Sebelum menjalankan script ini, pastikan sistem Anda telah terinstall:
 ## 🚀 Cara Penggunaan
 
 1. **Clone atau Simpan Script**
-   Simpan kode script ke dalam file dengan nama `zte_generator.py`.
+   Simpan kode script ke dalam file dengan nama `register-onu.py`.
 
 2. **Jalankan melalui Terminal / Command Prompt**
    ```bash
-   python zte_generator.py
+   register-onu.py
