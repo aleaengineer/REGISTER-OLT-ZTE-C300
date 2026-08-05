@@ -1,0 +1,16 @@
+{
+  "olt": {
+    "host": "192.168.99.10",
+    "port": 22,
+    "username": "nocafna",
+    "password": "AFNAZTE2026!",
+    "enable_password": ""
+  },
+  "onu_type": "ZTE-F601",
+  "tcont_name": "tcont-1",
+  "tcont_profile": "unlimited",
+  "gemport_name": "gemport-1",
+  "onu_id_range": [1, 128],
+  "vlan_list": [10, 11, 12, 13, 14, 17, 18, 33, 44, 99, 100, 1902],
+  "log_file": "register_log.txt"
+}
