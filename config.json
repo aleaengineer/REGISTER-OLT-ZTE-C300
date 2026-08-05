@@ -1,9 +1,9 @@
 {
   "olt": {
-    "host": "192.168.99.10",
+    "host": "192.168.1.1",
     "port": 22,
-    "username": "nocafna",
-    "password": "AFNAZTE2026!",
+    "username": "username",
+    "password": "password!",
     "enable_password": ""
   },
   "onu_type": "ZTE-F601",
